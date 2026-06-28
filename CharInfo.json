@@ -1,278 +1,88 @@
-{
-  "000101": {
+[
+  {
+    "charId": "0001",
     "charName": "Lathel",
-    "costumeName": "Herb Tracker",
-    "spine": "char000101",
-    "cutscene": "cutscene_char000101"
+    "rarity": 5,
+    "costumes": [
+      {
+        "costumeId": "000101",
+        "costumeName": "Herb Tracker",
+        "spine": "char000101",
+        "cutscene": "cutscene_char000101"
+      },
+      {
+        "costumeId": "000102",
+        "costumeName": "Lonely Survivor",
+        "spine": "char000102",
+        "cutscene": ""
+      },
+      {
+        "costumeId": "000103",
+        "costumeName": "Homunculus",
+        "spine": "char000103",
+        "cutscene": "cutscene_char000103"
+      },
+      {
+        "costumeId": "000104",
+        "costumeName": "Dark Knight",
+        "spine": "char000104",
+        "cutscene": ""
+      },
+      {
+        "costumeId": "000105",
+        "costumeName": "Promise of Vengeance",
+        "spine": "char000105",
+        "cutscene": ""
+      },
+      {
+        "costumeId": "000106",
+        "costumeName": "Pool Party",
+        "spine": "char000106",
+        "cutscene": ""
+      }
+    ]
   },
-  "000102": {
-    "charName": "Lathel",
-    "costumeName": "Lonely Survivor",
-    "spine": "char000102",
-    "cutscene": ""
-  },
-  "000103": {
-    "charName": "Lathel",
-    "costumeName": "Homunculus",
-    "spine": "char000103",
-    "cutscene": "cutscene_char000103"
-  },
-  "000104": {
-    "charName": "Lathel",
-    "costumeName": "Dark Knight",
-    "spine": "char000104",
-    "cutscene": ""
-  },
-  "000105": {
-    "charName": "Lathel",
-    "costumeName": "Promise of Vengeance",
-    "spine": "char000105",
-    "cutscene": ""
-  },
-  "000106": {
-    "charName": "Lathel",
-    "costumeName": "Pool Party",
-    "spine": "char000106",
-    "cutscene": ""
-  },
-  "000201": {
+  {
+    "charId": "0002",
     "charName": "Justia",
-    "costumeName": "Knight of Blood",
-    "spine": "char000201",
-    "cutscene": "cutscene_char000201"
-  },
-  "000202": {
-    "charName": "Justia",
-    "costumeName": "White Reaper",
-    "spine": "char000202",
-    "cutscene": "cutscene_char000202"
-  },
-  "000203": {
-    "charName": "Justia",
-    "costumeName": "Blood Glutton",
-    "spine": "char000203",
-    "cutscene": "cutscene_char000203"
-  },
-  "000204": {
-    "charName": "Justia",
-    "costumeName": "Kendo Club",
-    "spine": "char000204",
-    "cutscene": "cutscene_char000204"
-  },
-  "000206": {
-    "charName": "Justia",
-    "costumeName": "Pool Party",
-    "spine": "char000206",
-    "cutscene": "cutscene_char000206"
-  },
-  "000296": {
-    "charName": "Justia",
-    "costumeName": "Hot Summer Dream",
-    "spine": "char000296",
-    "cutscene": "cutscene_char000296"
-  },
-  "000301": {
-    "charName": "Scheherazade",
-    "costumeName": "The Lapis Witch",
-    "spine": "char000301",
-    "cutscene": "cutscene_char000301"
-  },
-  "000303": {
-    "charName": "Scheherazade",
-    "costumeName": "The Magic School Professor",
-    "spine": "char000303",
-    "cutscene": "cutscene_char000303"
-  },
-  "000304": {
-    "charName": "Scheherazade",
-    "costumeName": "Code Name S",
-    "spine": "char000304",
-    "cutscene": "cutscene_char000304"
-  },
-  "000306": {
-    "charName": "Scheherazade",
-    "costumeName": "Pool Party",
-    "spine": "char000306",
-    "cutscene": "cutscene_char000306"
-  },
-  "000401": {
-    "charName": "Gray",
-    "costumeName": "The Sharpshooter of the Mist",
-    "spine": "char000401",
-    "cutscene": "cutscene_char000401"
-  },
-  "000402": {
-    "charName": "Gray",
-    "costumeName": "B-Rank Manager",
-    "spine": "char000402",
-    "cutscene": ""
-  },
-  "000403": {
-    "charName": "Gray",
-    "costumeName": "Vanguard",
-    "spine": "char000403",
-    "cutscene": ""
-  },
-  "000406": {
-    "charName": "Gray",
-    "costumeName": "Pool Party",
-    "spine": "char000406",
-    "cutscene": ""
-  },
-  "000501": {
-    "charName": "Rou",
-    "costumeName": "White Cat",
-    "spine": "char000501",
-    "cutscene": "cutscene_char000501"
-  },
-  "000502": {
-    "charName": "Rou",
-    "costumeName": "Red Riding Hood",
-    "spine": "char000502",
-    "cutscene": "cutscene_char000502"
-  },
-  "000502_c": {
-    "charName": "Rou",
-    "costumeName": "Red Riding Hood (Censored)",
-    "spine": "char000502_c",
-    "cutscene": ""
-  },
-  "000504": {
-    "charName": "Rou",
-    "costumeName": "Nature's Claw",
-    "spine": "char000504",
-    "cutscene": "cutscene_char000504"
-  },
-  "000506": {
-    "charName": "Rou",
-    "costumeName": "Stray Cat",
-    "spine": "char000506",
-    "cutscene": "cutscene_char000506"
-  },
-  "000601": {
-    "charName": "Olstein",
-    "costumeName": "The Fiend Scholar",
-    "spine": "char000601",
-    "cutscene": ""
-  },
-  "000604": {
-    "charName": "Olstein",
-    "costumeName": "Sage of Blue Clouds",
-    "spine": "char000604",
-    "cutscene": "cutscene_char000604"
-  },
-  "000701": {
-    "charName": "Eclipse",
-    "costumeName": "Dimension Witch",
-    "spine": "char000701",
-    "cutscene": "cutscene_char000701"
-  },
-  "000706": {
-    "charName": "Eclipse",
-    "costumeName": "Nightmare Bunny",
-    "spine": "char000706",
-    "cutscene": "cutscene_char000706"
-  },
-  "000707": {
-    "charName": "Eclipse",
-    "costumeName": "Beach Vacation",
-    "spine": "char000707",
-    "cutscene": "cutscene_char000707"
-  },
-  "000708": {
-    "charName": "Eclipse",
-    "costumeName": "Dream Bride",
-    "spine": "char000708",
-    "cutscene": "cutscene_char000708"
-  },
-  "000801": {
-    "charName": "Rubia",
-    "costumeName": "Thorn of the Desert",
-    "spine": "char000801",
-    "cutscene": "cutscene_char000801"
-  },
-  "000804": {
-    "charName": "Rubia",
-    "costumeName": "The Empress of the Ocean",
-    "spine": "char000804",
-    "cutscene": "cutscene_char000804"
-  },
-  "000806": {
-    "charName": "Rubia",
-    "costumeName": "Maid Name C",
-    "spine": "char000806",
-    "cutscene": "cutscene_char000806"
-  },
-  "000807": {
-    "charName": "Rubia",
-    "costumeName": "Maid Bikini",
-    "spine": "char000807",
-    "cutscene": "cutscene_char000807"
-  },
-  "001001": {
-    "charName": "Sylvia",
-    "costumeName": "Desert Flower",
-    "spine": "char001001",
-    "cutscene": "cutscene_char001001"
-  },
-  "001002": {
-    "charName": "Sylvia",
-    "costumeName": "The Sword Queen",
-    "spine": "char001002",
-    "cutscene": "cutscene_char001002"
-  },
-  "001004": {
-    "charName": "Sylvia",
-    "costumeName": "Admiral",
-    "spine": "char001004",
-    "cutscene": "cutscene_char001004"
-  },
-  "001006": {
-    "charName": "Sylvia",
-    "costumeName": "Bikini Agent",
-    "spine": "char001006",
-    "cutscene": "cutscene_char001006"
-  },
-  "001101": {
-    "charName": "Teresse",
-    "costumeName": "Angel of Destruction",
-    "spine": "char001101",
-    "cutscene": "cutscene_char001101"
-  },
-  "001106": {
-    "charName": "Teresse",
-    "costumeName": "Medical Club",
-    "spine": "char001106",
-    "cutscene": "cutscene_char001106"
-  },
-  "001107": {
-    "charName": "Teresse",
-    "costumeName": "Beachside Angel",
-    "spine": "char001107",
-    "cutscene": "cutscene_char001107"
-  },
-  "001197": {
-    "charName": "Teresse",
-    "costumeName": "Milky Bikini",
-    "spine": "char001197",
-    "cutscene": "cutscene_char001197"
-  },
-  "001201": {
-    "charName": "Liatris",
-    "costumeName": "Rodev's Star",
-    "spine": "char001201",
-    "cutscene": "cutscene_char001201"
-  },
-  "001206": {
-    "charName": "Liatris",
-    "costumeName": "Neon Stalker",
-    "spine": "char001206",
-    "cutscene": "cutscene_char001206"
-  },
-  "001207": {
-    "charName": "Liatris",
-    "costumeName": "Maid Name R",
-    "spine": "char001207",
-    "cutscene": "cutscene_char001207"
+    "rarity": 5,
+    "costumes": [
+      {
+        "costumeId": "000201",
+        "costumeName": "Knight of Blood",
+        "spine": "char000201",
+        "cutscene": "cutscene_char000201"
+      },
+      {
+        "costumeId": "000202",
+        "costumeName": "White Reaper",
+        "spine": "char000202",
+        "cutscene": "cutscene_char000202"
+      },
+      {
+        "costumeId": "000203",
+        "costumeName": "Blood Glutton",
+        "spine": "char000203",
+        "cutscene": "cutscene_char000203"
+      },
+      {
+        "costumeId": "000204",
+        "costumeName": "Kendo Club",
+        "spine": "char000204",
+        "cutscene": "cutscene_char000204"
+      },
+      {
+        "costumeId": "000206",
+        "costumeName": "Pool Party",
+        "spine": "char000206",
+        "cutscene": "cutscene_char000206"
+      },
+      {
+        "costumeId": "000296",
+        "costumeName": "Hot Summer Dream",
+        "spine": "char000296",
+        "cutscene": "cutscene_char000296"
+      }
+    ]
   }
-}
+]
